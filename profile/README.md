@@ -4,7 +4,7 @@
 
 Since a lot of fellow github users know me by the handle "Aer", I've created a organization to make it clearer.
 
-Some personal projects and repositories will still be under my personal account, but those worthing sharing more or something I'd like to have more "public availability" (like modified AstrBot plugins), will be put under the name of this organization. Including forks, stuff that I'm interested in, and maybe some small projects that I just would like to publish.
+Some personal projects and repositories will still be under my personal account, but those worth sharing more or something I'd like to have more "public availability" (like modified AstrBot plugins), will be put under the name of this organization. Including forks, stuff that I'm interested in, and maybe some small projects that I just would like to publish.
 Currently, there ain't too many stuff here if any. It'll have some more soon.
 
 And yes, some repositories are agent assisted. If you have security concerns about those repositories, feel free to contact me through email. I'll check when I'm free, but there's no guarantee.
